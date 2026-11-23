@@ -1,54 +1,21 @@
-Licence propriétaire NITA Transfert
-====================================
+MIT License
 
-Copyright (c) NITA Transfert. Tous droits réservés.
+Copyright (c) 2026 NITA Transfert
 
-Ce logiciel et le code source associé (ci-après « le Logiciel ») sont la
-propriété exclusive de NITA Transfert et sont protégés par le droit d'auteur
-ainsi que par les traités internationaux applicables.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Objet
------
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Le Logiciel regroupe les kits de développement (SDK) permettant aux partenaires
-autorisés de NITA Transfert d'intégrer les APIs partenaires NITA.
-
-Concession de droits
---------------------
-
-NITA Transfert concède aux partenaires disposant d'un contrat d'intégration en
-vigueur un droit non exclusif, non transférable et révocable d'utiliser,
-d'installer et d'intégrer le Logiciel, dans le seul but de se connecter aux
-services NITA Transfert dans le cadre de ce contrat.
-
-Restrictions
-------------
-
-Sauf autorisation écrite préalable de NITA Transfert, il est interdit de :
-
-  - redistribuer, publier, revendre ou concéder le Logiciel à un tiers ;
-  - modifier, adapter ou créer des œuvres dérivées du Logiciel en vue d'une
-    distribution ;
-  - procéder à une ingénierie inverse au-delà de ce que la loi applicable
-    autorise impérativement ;
-  - retirer ou altérer les mentions de propriété présentes dans le Logiciel.
-
-Absence de garantie
--------------------
-
-LE LOGICIEL EST FOURNI « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU
-IMPLICITE, Y COMPRIS SANS S'Y LIMITER LES GARANTIES DE QUALITÉ MARCHANDE,
-D'ADÉQUATION À UN USAGE PARTICULIER ET D'ABSENCE DE CONTREFAÇON.
-
-Limitation de responsabilité
-----------------------------
-
-DANS TOUTE LA MESURE PERMISE PAR LA LOI APPLICABLE, NITA TRANSFERT NE SAURAIT
-ÊTRE TENU RESPONSABLE DE TOUT DOMMAGE DIRECT, INDIRECT, ACCESSOIRE, SPÉCIAL OU
-CONSÉCUTIF RÉSULTANT DE L'UTILISATION OU DE L'IMPOSSIBILITÉ D'UTILISER LE
-LOGICIEL.
-
-Contact
--------
-
-NITA Transfert — https://nitatransfert.com — support@nitatransfert.com
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

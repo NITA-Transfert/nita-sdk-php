@@ -10,7 +10,7 @@
         "api"
     ],
     "homepage": "https://github.com/NITA-Transfert/nita-sdk-php",
-    "license": "proprietary",
+    "license": "MIT",
     "authors": [
         {
             "name": "OpenAPI",
