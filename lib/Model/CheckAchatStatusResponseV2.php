@@ -60,7 +60,8 @@ class CheckAchatStatusResponseV2 implements ModelInterface, ArrayAccess, \JsonSe
         'code' => 'string',
         'description' => 'string',
         'codeAchat' => 'string',
-        'requestId' => 'string'
+        'requestId' => 'string',
+        'phonePayeur' => 'string'
     ];
 
     /**
@@ -74,7 +75,8 @@ class CheckAchatStatusResponseV2 implements ModelInterface, ArrayAccess, \JsonSe
         'code' => null,
         'description' => null,
         'codeAchat' => null,
-        'requestId' => null
+        'requestId' => null,
+        'phonePayeur' => null
     ];
 
     /**
@@ -86,7 +88,8 @@ class CheckAchatStatusResponseV2 implements ModelInterface, ArrayAccess, \JsonSe
         'code' => false,
         'description' => false,
         'codeAchat' => false,
-        'requestId' => false
+        'requestId' => false,
+        'phonePayeur' => false
     ];
 
     /**
@@ -178,7 +181,8 @@ class CheckAchatStatusResponseV2 implements ModelInterface, ArrayAccess, \JsonSe
         'code' => 'code',
         'description' => 'description',
         'codeAchat' => 'codeAchat',
-        'requestId' => 'requestId'
+        'requestId' => 'requestId',
+        'phonePayeur' => 'phonePayeur'
     ];
 
     /**
@@ -190,7 +194,8 @@ class CheckAchatStatusResponseV2 implements ModelInterface, ArrayAccess, \JsonSe
         'code' => 'setCode',
         'description' => 'setDescription',
         'codeAchat' => 'setCodeAchat',
-        'requestId' => 'setRequestId'
+        'requestId' => 'setRequestId',
+        'phonePayeur' => 'setPhonePayeur'
     ];
 
     /**
@@ -202,7 +207,8 @@ class CheckAchatStatusResponseV2 implements ModelInterface, ArrayAccess, \JsonSe
         'code' => 'getCode',
         'description' => 'getDescription',
         'codeAchat' => 'getCodeAchat',
-        'requestId' => 'getRequestId'
+        'requestId' => 'getRequestId',
+        'phonePayeur' => 'getPhonePayeur'
     ];
 
     /**
@@ -266,6 +272,7 @@ class CheckAchatStatusResponseV2 implements ModelInterface, ArrayAccess, \JsonSe
         $this->setIfExists('description', $data ?? [], null);
         $this->setIfExists('codeAchat', $data ?? [], null);
         $this->setIfExists('requestId', $data ?? [], null);
+        $this->setIfExists('phonePayeur', $data ?? [], null);
     }
 
     /**
@@ -414,6 +421,33 @@ class CheckAchatStatusResponseV2 implements ModelInterface, ArrayAccess, \JsonSe
             throw new \InvalidArgumentException('non-nullable requestId cannot be null');
         }
         $this->container['requestId'] = $requestId;
+
+        return $this;
+    }
+
+    /**
+     * Gets phonePayeur
+     *
+     * @return string|null
+     */
+    public function getPhonePayeur()
+    {
+        return $this->container['phonePayeur'];
+    }
+
+    /**
+     * Sets phonePayeur
+     *
+     * @param string|null $phonePayeur Numéro MyNITA qui a payé l'achat. Peut différer du phoneClient envoyé à la création. Présent seulement quand l'achat est payé.
+     *
+     * @return self
+     */
+    public function setPhonePayeur($phonePayeur)
+    {
+        if (is_null($phonePayeur)) {
+            throw new \InvalidArgumentException('non-nullable phonePayeur cannot be null');
+        }
+        $this->container['phonePayeur'] = $phonePayeur;
 
         return $this;
     }
